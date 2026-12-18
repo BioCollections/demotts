@@ -1,0 +1,35 @@
+{
+  "name": "public-sites-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev:tts": "cross-env NEXT_PUBLIC_BRAND=tts next dev -p 3021",
+    "dev:ikms": "cross-env NEXT_PUBLIC_BRAND=ikms next dev -p 3022",
+    "dev:tts:https": "cross-env NEXT_PUBLIC_BRAND=tts next dev -p 3021 --experimental-https",
+    "dev:ikms:https": "cross-env NEXT_PUBLIC_BRAND=ikms next dev -p 3022 --experimental-https",
+    "build": "next build",
+    "build:tts": "cross-env NEXT_PUBLIC_BRAND=tts next build",
+    "build:ikms": "cross-env NEXT_PUBLIC_BRAND=ikms next build",
+    "start": "next start",
+    "start:tts": "cross-env NEXT_PUBLIC_BRAND=tts next start -p 3021",
+    "start:ikms": "cross-env NEXT_PUBLIC_BRAND=ikms next start -p 3022",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@phosphor-icons/react": "^2.1.10",
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "cross-env": "^10.1.0",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
+}

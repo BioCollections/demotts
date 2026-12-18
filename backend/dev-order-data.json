@@ -1,0 +1,710 @@
+{
+  "about": "Sample data for local development and tests. Nothing here is a real facility, customer, coupon or code. Loaded when ORDER_DATA_DRIVER=memory.",
+  "facilities": [
+    {
+      "state": "FL",
+      "hours": "Monday to Friday, 8:00 AM to 5:00 PM. Saturday, 9:00 AM to 1:00 PM",
+      "sites": [
+        "tts",
+        "ikms"
+      ],
+      "region": "us",
+      "owned": true,
+      "drawFeeCents": 0,
+      "collectsSwabs": true,
+      "kitsOnSite": true,
+      "id": 9001,
+      "name": "Sample Lab Miami",
+      "addressLines": [
+        "100 Example Way, Suite 1"
+      ],
+      "city": "Miami",
+      "postalCode": "33101",
+      "country": "US",
+      "latitude": 25.7743,
+      "longitude": -80.1937,
+      "phone": "(305) 555-0100",
+      "calendar": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "state": "CA",
+      "hours": "Monday to Friday, 9:00 AM to 5:00 PM",
+      "sites": [
+        "tts",
+        "ikms"
+      ],
+      "region": "us",
+      "owned": true,
+      "drawFeeCents": 0,
+      "collectsSwabs": true,
+      "kitsOnSite": true,
+      "id": 9002,
+      "name": "Sample Lab Los Angeles",
+      "addressLines": [
+        "200 Example Blvd"
+      ],
+      "city": "Northridge",
+      "postalCode": "91324",
+      "country": "US",
+      "latitude": 34.2283,
+      "longitude": -118.5368,
+      "phone": "(818) 555-0100",
+      "calendar": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "state": "NV",
+      "hours": "Monday to Friday, 9:00 AM to 5:00 PM",
+      "sites": [
+        "tts"
+      ],
+      "region": "us",
+      "owned": true,
+      "drawFeeCents": 0,
+      "collectsSwabs": true,
+      "kitsOnSite": true,
+      "id": 9003,
+      "name": "Sample Lab Las Vegas",
+      "addressLines": [
+        "300 Example Ave"
+      ],
+      "city": "Las Vegas",
+      "postalCode": "89101",
+      "country": "US",
+      "latitude": 36.1716,
+      "longitude": -115.1391,
+      "phone": "(702) 555-0100",
+      "calendar": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "closedDates": [
+          "2026-12-24"
+        ]
+      },
+      "notice": "Closed on December 24."
+    },
+    {
+      "state": "GA",
+      "hours": "Monday to Friday, 9:00 AM to 5:00 PM",
+      "sites": [
+        "tts",
+        "ikms"
+      ],
+      "region": "us",
+      "owned": false,
+      "drawFeeCents": 2500,
+      "collectsSwabs": false,
+      "kitsOnSite": true,
+      "id": 9010,
+      "name": "Sample Draw Site Atlanta",
+      "addressLines": [
+        "410 Example St"
+      ],
+      "city": "Atlanta",
+      "postalCode": "30303",
+      "country": "US",
+      "latitude": 33.749,
+      "longitude": -84.388,
+      "phone": "(404) 555-0100",
+      "shipping": {
+        "nextBusinessDayCents": 3500,
+        "saturdayDeliveryCents": 6500
+      },
+      "calendar": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "state": "IL",
+      "hours": "Monday to Friday, 9:00 AM to 5:00 PM",
+      "sites": [
+        "tts"
+      ],
+      "region": "us",
+      "owned": false,
+      "drawFeeCents": 3000,
+      "collectsSwabs": true,
+      "kitsOnSite": true,
+      "id": 9011,
+      "name": "Sample Draw Site Chicago",
+      "addressLines": [
+        "411 Example St",
+        "Floor 2"
+      ],
+      "city": "Chicago",
+      "postalCode": "60601",
+      "country": "US",
+      "latitude": 41.8853,
+      "longitude": -87.6216,
+      "phone": "(312) 555-0100",
+      "shipping": {
+        "nextBusinessDayCents": 3500,
+        "saturdayDeliveryCents": 6500
+      },
+      "calendar": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "state": "WA",
+      "hours": "Monday to Wednesday, 9:00 AM to 3:00 PM",
+      "sites": [
+        "tts",
+        "ikms"
+      ],
+      "region": "us",
+      "owned": false,
+      "drawFeeCents": 2000,
+      "collectsSwabs": false,
+      "kitsOnSite": false,
+      "id": 9012,
+      "name": "Sample Draw Site Seattle",
+      "addressLines": [
+        "412 Example St"
+      ],
+      "city": "Seattle",
+      "postalCode": "98101",
+      "country": "US",
+      "latitude": 47.6101,
+      "longitude": -122.3344,
+      "phone": "(206) 555-0100",
+      "shipping": {
+        "nextBusinessDayCents": 3500,
+        "saturdayDeliveryCents": 6500
+      },
+      "calendar": {
+        "weekdays": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "state": "NY",
+      "hours": "Monday to Friday, 9:00 AM to 5:00 PM",
+      "sites": [
+        "tts"
+      ],
+      "region": "us",
+      "owned": false,
+      "drawFeeCents": 3500,
+      "collectsSwabs": true,
+      "kitsOnSite": true,
+      "id": 9013,
+      "name": "Sample Draw Site New York",
+      "addressLines": [
+        "413 Example St"
+      ],
+      "city": "New York",
+      "postalCode": "10001",
+      "country": "US",
+      "latitude": 40.7506,
+      "longitude": -73.9972,
+      "phone": "(212) 555-0100",
+      "shipping": {
+        "nextBusinessDayCents": 3500,
+        "saturdayDeliveryCents": 6500
+      },
+      "calendar": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "appointment": {
+        "note": "This facility sees patients by appointment only. Call to book your time after ordering."
+      }
+    },
+    {
+      "state": "ON",
+      "hours": "Monday to Friday, 9:00 AM to 5:00 PM",
+      "sites": [
+        "tts"
+      ],
+      "region": "us",
+      "owned": false,
+      "drawFeeCents": 3000,
+      "collectsSwabs": false,
+      "kitsOnSite": true,
+      "id": 9020,
+      "name": "Sample Draw Site Toronto",
+      "addressLines": [
+        "420 Example Rd"
+      ],
+      "city": "Toronto",
+      "postalCode": "M5H 2N2",
+      "country": "CA",
+      "latitude": 43.6511,
+      "longitude": -79.3832,
+      "phone": "(416) 555-0100",
+      "shipping": {
+        "nextBusinessDayCents": 5000
+      },
+      "calendar": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "state": "",
+      "hours": "Monday to Friday, 9:00 AM to 5:00 PM",
+      "sites": [
+        "tts"
+      ],
+      "region": "eu",
+      "owned": true,
+      "drawFeeCents": 0,
+      "collectsSwabs": false,
+      "kitsOnSite": true,
+      "id": 9101,
+      "name": "Sample Lab Budapest",
+      "addressLines": [
+        "1 Minta utca"
+      ],
+      "city": "Budapest",
+      "postalCode": "1051",
+      "country": "HU",
+      "latitude": 47.4979,
+      "longitude": 19.0402,
+      "phone": "+36 1 555 0100",
+      "calendar": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "state": "",
+      "hours": "Monday to Wednesday, 9:00 to 15:00",
+      "sites": [
+        "tts"
+      ],
+      "region": "eu",
+      "owned": false,
+      "drawFeeCents": 2000,
+      "collectsSwabs": false,
+      "kitsOnSite": true,
+      "id": 9102,
+      "name": "Sample Draw Site Prague",
+      "addressLines": [
+        "2 Ukazkova"
+      ],
+      "city": "Prague",
+      "postalCode": "110 00",
+      "country": "CZ",
+      "latitude": 50.0755,
+      "longitude": 14.4378,
+      "phone": "+420 555 010 100",
+      "prices": {
+        "mgen": 5000
+      },
+      "calendar": {
+        "weekdays": [
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  ],
+  "holidays": [
+    {
+      "country": "US",
+      "date": "2026-12-25",
+      "name": "Christmas Day",
+      "ownedFacilitiesClose": true
+    },
+    {
+      "country": "US",
+      "date": "2027-01-01",
+      "name": "New Year's Day",
+      "ownedFacilitiesClose": true
+    },
+    {
+      "country": "US",
+      "date": "2027-01-18",
+      "name": "Martin Luther King Jr. Day",
+      "ownedFacilitiesClose": false
+    },
+    {
+      "country": "US",
+      "date": "2027-02-15",
+      "name": "Presidents' Day",
+      "ownedFacilitiesClose": false
+    },
+    {
+      "country": "US",
+      "date": "2027-05-31",
+      "name": "Memorial Day",
+      "ownedFacilitiesClose": true
+    },
+    {
+      "country": "CA",
+      "date": "2026-12-25",
+      "name": "Christmas Day",
+      "ownedFacilitiesClose": true
+    },
+    {
+      "country": "CA",
+      "date": "2027-01-01",
+      "name": "New Year's Day",
+      "ownedFacilitiesClose": true
+    },
+    {
+      "country": "HU",
+      "date": "2026-12-25",
+      "name": "Christmas Day",
+      "ownedFacilitiesClose": true
+    },
+    {
+      "country": "HU",
+      "date": "2026-12-26",
+      "name": "Second Day of Christmas",
+      "ownedFacilitiesClose": true
+    },
+    {
+      "country": "HU",
+      "date": "2027-01-01",
+      "name": "New Year's Day",
+      "ownedFacilitiesClose": true
+    },
+    {
+      "country": "CZ",
+      "date": "2026-12-24",
+      "name": "Christmas Eve",
+      "ownedFacilitiesClose": true
+    },
+    {
+      "country": "CZ",
+      "date": "2026-12-25",
+      "name": "Christmas Day",
+      "ownedFacilitiesClose": true
+    },
+    {
+      "country": "CZ",
+      "date": "2027-01-01",
+      "name": "New Year's Day",
+      "ownedFacilitiesClose": true
+    }
+  ],
+  "profiles": [
+    {
+      "accountId": 900001,
+      "mhqValid": true,
+      "hbsagReactive": false,
+      "hcvReactive": false,
+      "clearId": true,
+      "hasOrderedBefore": true,
+      "retestItems": [],
+      "reminderDays": 14,
+      "agentId": null,
+      "lastFacilityId": 9001,
+      "referralCode": "SAMPLE77"
+    },
+    {
+      "accountId": 900005,
+      "mhqValid": true,
+      "hbsagReactive": false,
+      "hcvReactive": false,
+      "clearId": true,
+      "hasOrderedBefore": true,
+      "retestItems": [
+        "mgen"
+      ],
+      "reminderDays": 7,
+      "agentId": 801,
+      "lastFacilityId": 9010
+    },
+    {
+      "accountId": 900006,
+      "mhqValid": false,
+      "hbsagReactive": true,
+      "hcvReactive": true,
+      "clearId": false,
+      "hasOrderedBefore": false,
+      "retestItems": [],
+      "reminderDays": 14,
+      "agentId": null,
+      "lastFacilityId": null,
+      "governmentIdValid": false
+    },
+    {
+      "accountId": 900007,
+      "mhqValid": false,
+      "hbsagReactive": false,
+      "hcvReactive": false,
+      "clearId": false,
+      "hasOrderedBefore": false,
+      "retestItems": [],
+      "reminderDays": 14,
+      "agentId": null,
+      "lastFacilityId": null
+    },
+    {
+      "accountId": 900002,
+      "activated": false,
+      "mhqValid": false,
+      "governmentIdValid": false,
+      "hbsagReactive": false,
+      "hcvReactive": false,
+      "clearId": false,
+      "hasOrderedBefore": false,
+      "retestItems": [],
+      "reminderDays": 14,
+      "agentId": null,
+      "lastFacilityId": null
+    }
+  ],
+  "agents": [
+    {
+      "site": "tts",
+      "id": 801,
+      "name": "Sample Talent Agency"
+    },
+    {
+      "site": "tts",
+      "id": 802,
+      "name": "Example Management Group"
+    }
+  ],
+  "coupons": [
+    {
+      "code": "SAVE10",
+      "percent": 10,
+      "appliesTo": "tests",
+      "items": null,
+      "expiresOn": "2027-12-31",
+      "region": "us",
+      "site": null,
+      "onlineUse": true,
+      "ownedFacilitiesOnly": false,
+      "accountId": null,
+      "newCustomersOnly": false,
+      "maxRedemptions": null,
+      "redemptions": 0,
+      "usage": "once-per-person"
+    },
+    {
+      "code": "LAB20",
+      "fixedCents": 2000,
+      "appliesTo": "tests",
+      "items": [
+        "gsp"
+      ],
+      "expiresOn": "2027-12-31",
+      "region": "us",
+      "site": "tts",
+      "onlineUse": true,
+      "ownedFacilitiesOnly": true,
+      "accountId": null,
+      "newCustomersOnly": false,
+      "maxRedemptions": 500,
+      "redemptions": 12,
+      "usage": "unlimited"
+    },
+    {
+      "code": "SHIPFREE",
+      "percent": 100,
+      "appliesTo": "shipping",
+      "items": null,
+      "expiresOn": "2027-12-31",
+      "region": "us",
+      "site": null,
+      "onlineUse": true,
+      "ownedFacilitiesOnly": false,
+      "accountId": null,
+      "newCustomersOnly": false,
+      "maxRedemptions": null,
+      "redemptions": 0,
+      "usage": "unlimited"
+    },
+    {
+      "code": "FREE100",
+      "percent": 100,
+      "appliesTo": "both",
+      "items": null,
+      "expiresOn": "2027-12-31",
+      "region": "us",
+      "site": null,
+      "onlineUse": true,
+      "ownedFacilitiesOnly": false,
+      "accountId": 900001,
+      "newCustomersOnly": false,
+      "maxRedemptions": null,
+      "redemptions": 0,
+      "usage": "once-per-person"
+    },
+    {
+      "code": "WELCOME",
+      "percent": 15,
+      "appliesTo": "tests",
+      "items": null,
+      "expiresOn": "2027-12-31",
+      "region": "us",
+      "site": null,
+      "onlineUse": true,
+      "ownedFacilitiesOnly": false,
+      "accountId": null,
+      "newCustomersOnly": true,
+      "maxRedemptions": null,
+      "redemptions": 0,
+      "usage": "once-per-person"
+    },
+    {
+      "code": "OLD2025",
+      "percent": 25,
+      "appliesTo": "tests",
+      "items": null,
+      "expiresOn": "2025-12-31",
+      "region": "us",
+      "site": null,
+      "onlineUse": true,
+      "ownedFacilitiesOnly": false,
+      "accountId": null,
+      "newCustomersOnly": false,
+      "maxRedemptions": null,
+      "redemptions": 0,
+      "usage": "once-per-person"
+    },
+    {
+      "code": "EURO10",
+      "percent": 10,
+      "appliesTo": "tests",
+      "items": null,
+      "expiresOn": "2027-12-31",
+      "region": "eu",
+      "site": "tts",
+      "onlineUse": true,
+      "ownedFacilitiesOnly": false,
+      "accountId": null,
+      "newCustomersOnly": false,
+      "maxRedemptions": null,
+      "redemptions": 0,
+      "usage": "once-per-person"
+    }
+  ],
+  "producerCodes": [
+    {
+      "code": "7105420277425504",
+      "itemIds": [
+        "gsp"
+      ],
+      "valueCents": 19000,
+      "used": false,
+      "redeemable": true
+    },
+    {
+      "code": "7289743057702383",
+      "itemIds": [
+        "gsp",
+        "ctgc-swabs"
+      ],
+      "valueCents": 24000,
+      "used": false,
+      "redeemable": true
+    },
+    {
+      "code": "7345597795322848",
+      "itemIds": [
+        "gsp",
+        "ctgc-swabs",
+        "mgen"
+      ],
+      "valueCents": 26500,
+      "used": false,
+      "redeemable": true
+    },
+    {
+      "code": "7439805704412736",
+      "itemIds": [
+        "gsp"
+      ],
+      "valueCents": 19000,
+      "used": true,
+      "redeemable": true
+    }
+  ],
+  "memberships": [
+    {
+      "accountId": 900005,
+      "hasMembership": true,
+      "covered": true,
+      "reasons": [],
+      "planName": "Unlimited Pass",
+      "shippingIncluded": false,
+      "period": {
+        "id": 5001,
+        "start": "2026-12-01",
+        "end": "2027-01-01"
+      },
+      "orders": {
+        "used": 1,
+        "limit": null
+      }
+    }
+  ],
+  "discounts": [
+    {
+      "id": "sample-event-2026",
+      "label": "10% sample event discount",
+      "site": "tts",
+      "region": "us",
+      "from": "2026-12-01",
+      "to": "2027-01-31",
+      "percent": 10,
+      "requiresClearId": true,
+      "itemsExactly": [
+        "gsp",
+        "ctgc-swabs",
+        "mgen"
+      ]
+    }
+  ]
+}

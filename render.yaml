@@ -1,0 +1,24 @@
+# Render Blueprint: the demo backend (sample data only, see backend/src/demo-env.ts).
+services:
+  - type: web
+    name: tts-demo-backend
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: npm ci && npm run build
+    startCommand: node dist/main
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      # The Vercel URLs of each site, e.g. https://tts-demo.vercel.app
+      # (comma-separated if a site has more than one). Sign-ins from other origins are refused.
+      - key: TTS_ORIGINS
+        sync: false
+      - key: IKMS_ORIGINS
+        sync: false
+      # Calls arrive through Vercel; believe every X-Forwarded-For so sign-in
+      # limits count each visitor rather than all of Vercel together.
+      # (Express accepts neither "true" nor /0 here, hence the halves.)
+      - key: TRUST_PROXY
+        value: "0.0.0.0/1,128.0.0.0/1,::/1,8000::/1"

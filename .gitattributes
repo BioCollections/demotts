@@ -1,0 +1,4 @@
+# Apple fetches these files to confirm each domain belongs to the merchant.
+# They are served exactly as the classic sites serve them: git must not
+# convert their line endings.
+frontend/public/brands/*/apple-developer-merchantid-domain-association -text

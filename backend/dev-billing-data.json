@@ -1,0 +1,25 @@
+{
+  "plans": [
+    { "id": 1, "name": "Monthly Pass", "priceCents": 13900, "shippingIncluded": false, "ordersPerPeriod": 1 },
+    { "id": 2, "name": "Twice Monthly Pass", "priceCents": 24900, "shippingIncluded": false, "ordersPerPeriod": 2 },
+    { "id": 3, "name": "Unlimited Pass", "priceCents": 39900, "shippingIncluded": false, "ordersPerPeriod": null }
+  ],
+  "memberships": [
+    { "accountId": 900005, "id": 4001, "status": "active", "planId": 3, "months": 3 }
+  ],
+  "cards": [
+    { "accountId": 900005, "id": 7001, "brand": "Visa", "last4": "1111", "isDefault": true, "addedMonthsAgo": 2 },
+    { "accountId": 900005, "id": 7002, "brand": "Mastercard", "last4": "4444", "isDefault": false, "addedMonthsAgo": 0 }
+  ],
+  "terms": {
+    "versionId": 1,
+    "content": "<h3>Sample membership terms</h3><p>These are sample terms for development. Your default payment method is charged every month until you cancel. Payments are final and non-refundable.</p><p>You can cancel at any time on the Billing page. You keep your benefits until the end of the period you paid for.</p>"
+  },
+  "termsAcceptedBy": [900005],
+  "cancelReasons": [
+    { "id": 1, "description": "Too expensive", "freeText": false },
+    { "id": 2, "description": "Not testing as often", "freeText": false },
+    { "id": 3, "description": "Moving away", "freeText": false },
+    { "id": 4, "description": "Other", "freeText": true }
+  ]
+}

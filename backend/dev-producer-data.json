@@ -1,0 +1,298 @@
+{
+  "about": "Sample Producer/Agent dashboard for development (ORDER_DATA_DRIVER=memory). Invented people, matching dev-accounts.json and dev-dashboard-data.json; the unused credit codes are the producer codes of dev-order-data.json, so they can be typed on the sample order page. Dates are written as days ago.",
+  "producers": [
+    {
+      "userId": 900101,
+      "companyId": 7001,
+      "title": "Mr.",
+      "firstName": "Tomas",
+      "lastName": "Varga",
+      "company": "Example Studio",
+      "addressLines": ["200 Sample Boulevard, Suite 5", "Los Angeles, CA 90001"],
+      "phone": "+1 (323) 555-0100",
+      "fax": "",
+      "email": "producer@example.test",
+      "billing": {
+        "address": "200 Sample Boulevard, Suite 5",
+        "city": "Los Angeles",
+        "state": "CA"
+      },
+      "preliminaryResults": false,
+      "anyCountry": false,
+      "agencyId": 801,
+      "previousSignIn": { "daysAgo": 2, "time": "14:05", "ip": "203.0.113.7" }
+    }
+  ],
+  "talents": [
+    {
+      "id": 900001,
+      "title": "",
+      "firstName": "Dana",
+      "lastName": "Rivera",
+      "birthDate": "1994-03-18",
+      "stageNames": ["Dana Vale"],
+      "crew": false,
+      "nickname": "",
+      "visibleTo": "all",
+      "pickedBy": [],
+      "agencyId": 801,
+      "venueCompanies": []
+    },
+    {
+      "id": 900005,
+      "title": "",
+      "firstName": "Priya",
+      "lastName": "Nair",
+      "birthDate": "1991-11-02",
+      "stageNames": [],
+      "crew": false,
+      "nickname": "",
+      "visibleTo": "selected",
+      "pickedBy": [900101],
+      "agencyId": null,
+      "venueCompanies": []
+    },
+    {
+      "id": 900006,
+      "title": "",
+      "firstName": "Jordan",
+      "lastName": "Blake",
+      "birthDate": "1988-07-25",
+      "stageNames": [],
+      "crew": false,
+      "nickname": "",
+      "visibleTo": "all",
+      "pickedBy": [],
+      "agencyId": null,
+      "venueCompanies": []
+    },
+    {
+      "id": 900007,
+      "title": "",
+      "firstName": "Sam",
+      "lastName": "Okoye",
+      "birthDate": "1999-01-09",
+      "stageNames": [],
+      "crew": false,
+      "nickname": "",
+      "visibleTo": "all",
+      "pickedBy": [],
+      "agencyId": null,
+      "venueCompanies": []
+    },
+    {
+      "id": 900004,
+      "title": "",
+      "firstName": "Noor",
+      "lastName": "Haddad",
+      "birthDate": "1985-05-30",
+      "stageNames": [],
+      "crew": true,
+      "nickname": "Noor H.",
+      "visibleTo": "all",
+      "pickedBy": [],
+      "agencyId": null,
+      "venueCompanies": []
+    },
+    {
+      "id": 900008,
+      "title": "",
+      "firstName": "Riley",
+      "lastName": "Chen",
+      "birthDate": "1996-09-14",
+      "stageNames": ["Riley Storm", "RC"],
+      "crew": false,
+      "nickname": "",
+      "visibleTo": "selected",
+      "pickedBy": [],
+      "agencyId": 801,
+      "venueCompanies": []
+    },
+    {
+      "id": 900009,
+      "title": "",
+      "firstName": "Morgan",
+      "lastName": "Ellis",
+      "birthDate": "1990-02-21",
+      "stageNames": [],
+      "crew": false,
+      "nickname": "",
+      "visibleTo": "selected",
+      "pickedBy": [],
+      "agencyId": null,
+      "venueCompanies": []
+    }
+  ],
+  "results": [
+    {
+      "talentId": 900008,
+      "orderId": 880041,
+      "drawDaysAgo": 1,
+      "panels": ["GSP", "CT/GC-SWABS"],
+      "state": "pending"
+    },
+    {
+      "talentId": 900008,
+      "orderId": 880035,
+      "drawDaysAgo": 12,
+      "panels": ["GSP"],
+      "state": "ready"
+    },
+    {
+      "talentId": 900008,
+      "orderId": 880038,
+      "drawDaysAgo": 4,
+      "panels": ["GSP"],
+      "state": "ready",
+      "preliminary": true
+    }
+  ],
+  "credits": [
+    {
+      "id": 12041,
+      "companyId": 7001,
+      "userId": 900101,
+      "panel": 2,
+      "code": "7105420277425504",
+      "purchasedBy": "producer@example.test",
+      "purchasedDaysAgo": 6,
+      "purchasedTime": "10:12",
+      "transactionId": "SAMPLE-60218834",
+      "state": "available"
+    },
+    {
+      "id": 12042,
+      "companyId": 7001,
+      "userId": 900101,
+      "panel": 6,
+      "code": "7289743057702383",
+      "purchasedBy": "producer@example.test",
+      "purchasedDaysAgo": 6,
+      "purchasedTime": "10:12",
+      "transactionId": "SAMPLE-60218834",
+      "state": "available"
+    },
+    {
+      "id": 12043,
+      "companyId": 7001,
+      "userId": 900101,
+      "panel": 7,
+      "code": "7345597795322848",
+      "purchasedBy": "producer@example.test",
+      "purchasedDaysAgo": 6,
+      "purchasedTime": "10:12",
+      "transactionId": "SAMPLE-60218834",
+      "state": "available"
+    },
+    {
+      "id": 11987,
+      "companyId": 7001,
+      "userId": 900101,
+      "panel": 2,
+      "code": "7439805704412736",
+      "purchasedBy": "producer@example.test",
+      "purchasedDaysAgo": 40,
+      "purchasedTime": "16:47",
+      "transactionId": "SAMPLE-60104410",
+      "state": "used",
+      "usedBy": {
+        "talentId": 900001,
+        "firstName": "Dana",
+        "lastName": "Rivera",
+        "daysAgo": 18,
+        "time": "09:03"
+      }
+    },
+    {
+      "id": 11988,
+      "companyId": 7001,
+      "userId": 900101,
+      "panel": 2,
+      "code": "7610284433905127",
+      "purchasedBy": "producer@example.test",
+      "purchasedDaysAgo": 40,
+      "purchasedTime": "16:47",
+      "transactionId": "SAMPLE-60104410",
+      "state": "used-awaiting-samples",
+      "usedBy": {
+        "talentId": 900008,
+        "firstName": "Riley",
+        "lastName": "Chen",
+        "daysAgo": 1,
+        "time": "18:22"
+      }
+    },
+    {
+      "id": 11790,
+      "companyId": 7001,
+      "userId": 900101,
+      "panel": 2,
+      "code": "9666310455820916",
+      "purchasedBy": "producer@example.test",
+      "purchasedDaysAgo": 75,
+      "purchasedTime": "11:30",
+      "transactionId": "FREE CODE",
+      "state": "expired",
+      "free": true
+    }
+  ],
+  "testsOrdered": [
+    {
+      "userId": 900101,
+      "orderId": 879950,
+      "orderedDaysAgo": 33,
+      "talentId": 900001,
+      "firstName": "Dana",
+      "lastName": "Rivera",
+      "drawDaysAgo": 31,
+      "facility": "Example Draw Site",
+      "transactionId": "SAMPLE-60150027",
+      "paymentMethod": "Credit Card",
+      "shippingMethod": "Next Business Day",
+      "trackingNumber": "794600000111",
+      "tests": ["Gold Standard Panel (GSP)"],
+      "status": "Completed"
+    },
+    {
+      "userId": 900101,
+      "orderId": 880020,
+      "orderedDaysAgo": 2,
+      "talentId": 900005,
+      "firstName": "Priya",
+      "lastName": "Nair",
+      "drawDaysAgo": 1,
+      "facility": "Example Draw Site",
+      "transactionId": "SAMPLE-60220915",
+      "paymentMethod": "Credit Card",
+      "shippingMethod": "Next Business Day",
+      "trackingNumber": "",
+      "tests": ["Gold Standard Panel (GSP)"],
+      "status": "In process"
+    }
+  ],
+  "queue": [
+    {
+      "orderId": 880012,
+      "talentId": 900001,
+      "createdDaysAgo": 1,
+      "createdTime": "16:20",
+      "facility": "Example Draw Site",
+      "state": "scanned",
+      "scannedAtTime": "09:42",
+      "trackingNumber": "794600000000"
+    },
+    {
+      "orderId": 880041,
+      "talentId": 900008,
+      "createdDaysAgo": 1,
+      "createdTime": "18:22",
+      "facility": "Example Draw Site",
+      "state": "pending"
+    }
+  ],
+  "recent": [
+    { "userId": 900101, "talentId": 900001 },
+    { "userId": 900101, "talentId": 900005 }
+  ],
+  "reportDays": [{ "agencyId": 801, "days": [2, 5] }]
+}

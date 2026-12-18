@@ -1,0 +1,165 @@
+@import "tailwindcss";
+
+/* Light theme only: both sites' logos are drawn for a light background. */
+:root {
+  --background: #f5f5f6;
+  --surface: #ffffff;
+  --foreground: #1f2328;
+  --muted: #5c6470;
+  --border: #d9dce1;
+  /* Something to finish, not an error: the account completion banner. */
+  --warning: #b45309;
+  --warning-surface: #fffbeb;
+  --warning-border: #f3d08a;
+}
+
+/* Brand colours, taken from each site's logo. layout.tsx sets data-brand. */
+[data-brand="tts"] {
+  --brand: #a31d23;
+  --brand-strong: #84161b;
+}
+
+[data-brand="ikms"] {
+  --brand: #ab2c3d;
+  --brand-strong: #8b2231;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-brand: var(--brand);
+  --color-brand-strong: var(--brand-strong);
+  --color-warning: var(--warning);
+  --color-warning-surface: var(--warning-surface);
+  --color-warning-border: var(--warning-border);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+/*
+ * Long-form text ported from the classic sites (policies, FAQ answers).
+ * Content pages write plain <h2>, <p>, <ul>, <table>; this styles them.
+ * Add class="not-prose" to a child to opt it out.
+ */
+@layer components {
+  .prose {
+    line-height: 1.7;
+  }
+
+  .prose :where(h2):not(:where(.not-prose, .not-prose *)) {
+    margin-top: 2.25rem;
+    margin-bottom: 0.75rem;
+    font-size: 1.25rem;
+    line-height: 1.35;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+
+  .prose :where(h3):not(:where(.not-prose, .not-prose *)) {
+    margin-top: 1.75rem;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+  }
+
+  .prose :where(p, ul, ol, table):not(:where(.not-prose, .not-prose *)) {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .prose > :first-child {
+    margin-top: 0;
+  }
+
+  .prose > :last-child {
+    margin-bottom: 0;
+  }
+
+  .prose :where(ul):not(:where(.not-prose, .not-prose *)) {
+    list-style: disc;
+    padding-left: 1.5rem;
+  }
+
+  .prose :where(ol):not(:where(.not-prose, .not-prose *)) {
+    list-style: decimal;
+    padding-left: 1.5rem;
+  }
+
+  .prose :where(li):not(:where(.not-prose, .not-prose *)) {
+    margin-top: 0.375rem;
+    margin-bottom: 0.375rem;
+  }
+
+  .prose :where(a):not(:where(.not-prose, .not-prose *)) {
+    color: var(--brand);
+    font-weight: 500;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  .prose :where(a):not(:where(.not-prose, .not-prose *)):hover {
+    color: var(--brand-strong);
+  }
+
+  .prose :where(strong):not(:where(.not-prose, .not-prose *)) {
+    font-weight: 600;
+  }
+
+  .prose :where(table):not(:where(.not-prose, .not-prose *)) {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.875rem;
+    line-height: 1.5;
+  }
+
+  .prose :where(th, td):not(:where(.not-prose, .not-prose *)) {
+    border: 1px solid var(--border);
+    padding: 0.625rem 0.75rem;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  .prose :where(th):not(:where(.not-prose, .not-prose *)) {
+    background: var(--background);
+    font-weight: 600;
+  }
+
+  /* Reference list under the FAQ. */
+  .prose .sources {
+    margin-top: 2.5rem;
+    font-size: 0.8125rem;
+    line-height: 1.6;
+    color: var(--muted);
+    overflow-wrap: anywhere;
+  }
+
+  /* Wide tables scroll sideways on small screens instead of breaking the page. */
+  .prose .table-scroll {
+    overflow-x: auto;
+    background: var(--surface);
+  }
+
+  .prose .table-scroll > table {
+    margin: 0;
+    min-width: 40rem;
+  }
+}
+
+/* Apple's button (apple-pay-sdk.js) is sized through its own properties. */
+apple-pay-button.apple-pay-button {
+  --apple-pay-button-width: 100%;
+  --apple-pay-button-height: 2.75rem;
+  --apple-pay-button-border-radius: 0.375rem;
+  --apple-pay-button-padding: 0 1rem;
+  --apple-pay-button-box-sizing: border-box;
+  display: block;
+  cursor: pointer;
+}

@@ -1,0 +1,77 @@
+[
+  {
+    "kind": "talent",
+    "id": 900001,
+    "email": "talent@example.test",
+    "firstName": "Dana",
+    "lastName": "Rivera",
+    "password": "demo1234",
+    "activated": true
+  },
+  {
+    "kind": "talent",
+    "id": 900002,
+    "email": "pending@example.test",
+    "firstName": "Imani",
+    "lastName": "Okafor",
+    "password": "demo1234",
+    "activated": false
+  },
+  {
+    "kind": "talent",
+    "id": 900003,
+    "email": "blocked@example.test",
+    "firstName": "Lucas",
+    "lastName": "Meyer",
+    "password": "demo1234",
+    "activated": true,
+    "blocked": true
+  },
+  {
+    "kind": "producer",
+    "id": 900101,
+    "email": "producer@example.test",
+    "firstName": "Tomas",
+    "lastName": "Varga",
+    "company": "Example Studio",
+    "password": "demo1234",
+    "activated": true
+  },
+  {
+    "kind": "facility",
+    "id": 900201,
+    "email": "facility@example.test",
+    "firstName": "",
+    "lastName": "",
+    "company": "Example Draw Site",
+    "password": "demo1234",
+    "activated": true
+  },
+  {
+    "kind": "talent",
+    "id": 900005,
+    "email": "member@example.test",
+    "firstName": "Priya",
+    "lastName": "Nair",
+    "password": "demo1234",
+    "activated": true
+  },
+  {
+    "kind": "talent",
+    "id": 900006,
+    "email": "modified@example.test",
+    "firstName": "Jordan",
+    "lastName": "Blake",
+    "password": "demo1234",
+    "activated": true
+  },
+  {
+    "kind": "talent",
+    "id": 900007,
+    "email": "nomhq@example.test",
+    "firstName": "Sam",
+    "lastName": "Okoye",
+    "password": "demo1234",
+    "activated": true
+  }
+]

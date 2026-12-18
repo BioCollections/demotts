@@ -1,0 +1,120 @@
+{
+  "questionnaire": {
+    "questions": [
+      {
+        "id": 8,
+        "text": "Sample question: if you are or may be pregnant, how many weeks?",
+        "textEs": "Pregunta de muestra: si está o puede estar embarazada, ¿cuántas semanas?",
+        "kind": "text",
+        "options": [],
+        "notApplicable": true,
+        "none": false
+      },
+      {
+        "id": 12,
+        "text": "Have you ever had syphilis?",
+        "textEs": "¿Ha tenido sífilis alguna vez?",
+        "kind": "choice",
+        "options": [
+          { "id": 1, "text": "Yes" },
+          { "id": 2, "text": "No" }
+        ],
+        "notApplicable": false,
+        "none": false
+      },
+      {
+        "id": 13,
+        "text": "Sample question: list the medications you take at this time.",
+        "textEs": "Pregunta de muestra: indique los medicamentos que toma actualmente.",
+        "kind": "long-text",
+        "options": [],
+        "notApplicable": false,
+        "none": true
+      },
+      {
+        "id": 15,
+        "text": "Sample question: have you been treated for an infection in the last 12 months?",
+        "kind": "choice",
+        "options": [
+          { "id": 14, "text": "Yes" },
+          { "id": 15, "text": "No" }
+        ],
+        "notApplicable": false,
+        "none": false
+      },
+      {
+        "id": 16,
+        "text": "Sample question: which infection, and when were you treated?",
+        "kind": "text",
+        "options": [],
+        "notApplicable": true,
+        "none": true
+      },
+      {
+        "id": 19,
+        "text": "Have you ever been diagnosed as HIV Positive?",
+        "kind": "choice",
+        "options": [
+          { "id": 16, "text": "Yes" },
+          { "id": 17, "text": "No" }
+        ],
+        "notApplicable": false,
+        "none": false
+      },
+      {
+        "id": 20,
+        "text": "Sample question: when were you diagnosed?",
+        "kind": "text",
+        "options": [],
+        "notApplicable": true,
+        "none": true
+      },
+      {
+        "id": 23,
+        "text": "Have you ever had a reactive/positive Anti-HCV (Hepatitis C) result?",
+        "kind": "choice",
+        "options": [
+          { "id": 31, "text": "Yes" },
+          { "id": 32, "text": "No" }
+        ],
+        "notApplicable": false,
+        "none": false
+      },
+      {
+        "id": 25,
+        "text": "Sample question: which of these have you been vaccinated against?",
+        "kind": "multiple",
+        "options": [
+          { "id": 40, "text": "Hepatitis A" },
+          { "id": 41, "text": "Hepatitis B" },
+          { "id": 42, "text": "HPV" },
+          { "id": 43, "text": "None of these" }
+        ],
+        "notApplicable": false,
+        "none": false
+      }
+    ],
+    "people": [
+      { "accountId": 900001, "language": "en", "male": false },
+      { "accountId": 900005, "language": "en", "male": false },
+      { "accountId": 900006, "language": "en", "male": true },
+      { "accountId": 900007, "language": "es", "male": true },
+      { "accountId": 900002, "language": "en", "male": false }
+    ]
+  },
+  "documentTypes": [
+    { "id": 1, "label": "United States Driver License (sample: read in full)" },
+    { "id": 2, "label": "Any Passport (sample: expiration date not read)" },
+    {
+      "id": 3,
+      "label": "Hungary Identity Card (sample: date always typed in)"
+    },
+    { "id": 4, "label": "Canada Driver License (sample: not recognized)" }
+  ],
+  "pictures": [
+    { "accountId": 900001, "width": 640, "height": 640 },
+    { "accountId": 900005, "width": 480, "height": 600 },
+    { "accountId": 900006, "width": 400, "height": 400 }
+  ],
+  "passes": [{ "accountId": 900005, "passId": "samplepass900005" }]
+}

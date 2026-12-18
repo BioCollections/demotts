@@ -1,0 +1,388 @@
+{
+  "about": "Sample dashboards for development (ORDER_DATA_DRIVER=memory). Invented people, matching dev-accounts.json. Dates are written as days from today.",
+  "people": [
+    {
+      "title": "",
+      "sex": "Female",
+      "stageNames": [
+        "Dana Vale"
+      ],
+      "twitter": "@danavale",
+      "address": {
+        "lines": [
+          "100 Sample Street"
+        ],
+        "city": "Miami",
+        "state": "FL",
+        "postalCode": "33101",
+        "country": "United States"
+      },
+      "countryId": 3,
+      "phone": "+1 (305) 555-0100",
+      "mhq": {
+        "status": "valid",
+        "inDays": 140
+      },
+      "governmentIdExpiresInDays": 900,
+      "phiAuthorized": true,
+      "phiRevoked": false,
+      "reminderDays": 14,
+      "smsAlerts": true,
+      "photoOnResults": true,
+      "agent": {
+        "state": "named",
+        "name": "Sample Talent Agency"
+      },
+      "resultsVisibleTo": "all",
+      "referralCode": "DRV481",
+      "picture": "approved",
+      "clearId": "installed",
+      "accountId": 900001,
+      "firstName": "Dana",
+      "lastName": "Rivera",
+      "email": "talent@example.test",
+      "birthDate": "1994-03-18"
+    },
+    {
+      "title": "",
+      "sex": "Female",
+      "stageNames": [],
+      "twitter": null,
+      "address": {
+        "lines": [
+          "100 Sample Street"
+        ],
+        "city": "Miami",
+        "state": "FL",
+        "postalCode": "33101",
+        "country": "United States"
+      },
+      "countryId": 3,
+      "phone": "+1 (305) 555-0100",
+      "mhq": {
+        "status": "valid",
+        "inDays": 140
+      },
+      "governmentIdExpiresInDays": 900,
+      "phiAuthorized": true,
+      "phiRevoked": false,
+      "reminderDays": 30,
+      "smsAlerts": true,
+      "photoOnResults": true,
+      "agent": {
+        "state": "none"
+      },
+      "resultsVisibleTo": "selected",
+      "referralCode": null,
+      "picture": "approved",
+      "clearId": "ready",
+      "accountId": 900005,
+      "firstName": "Priya",
+      "lastName": "Nair",
+      "email": "member@example.test",
+      "birthDate": "1991-11-02"
+    },
+    {
+      "title": "",
+      "sex": "Male",
+      "stageNames": [],
+      "twitter": null,
+      "address": {
+        "lines": [
+          "100 Sample Street"
+        ],
+        "city": "Miami",
+        "state": "FL",
+        "postalCode": "33101",
+        "country": "United States"
+      },
+      "countryId": 3,
+      "phone": "+1 (305) 555-0100",
+      "mhq": {
+        "status": "expired",
+        "inDays": -20
+      },
+      "governmentIdExpiresInDays": -12,
+      "phiAuthorized": true,
+      "phiRevoked": false,
+      "reminderDays": 0,
+      "smsAlerts": false,
+      "photoOnResults": true,
+      "agent": {
+        "state": "unspecified"
+      },
+      "resultsVisibleTo": "all",
+      "referralCode": null,
+      "picture": "approved",
+      "clearId": "none",
+      "accountId": 900006,
+      "firstName": "Jordan",
+      "lastName": "Blake",
+      "email": "modified@example.test",
+      "birthDate": "1988-07-25"
+    },
+    {
+      "title": "",
+      "sex": "Male",
+      "stageNames": [],
+      "twitter": null,
+      "address": {
+        "lines": [
+          "12 Sample utca"
+        ],
+        "city": "Budapest",
+        "state": "",
+        "postalCode": "1051",
+        "country": "Hungary"
+      },
+      "countryId": 18,
+      "phone": "+36 1 555 0100",
+      "mhq": {
+        "status": "none",
+        "inDays": null
+      },
+      "governmentIdExpiresInDays": 900,
+      "phiAuthorized": false,
+      "phiRevoked": false,
+      "reminderDays": 14,
+      "smsAlerts": true,
+      "photoOnResults": true,
+      "agent": {
+        "state": "none"
+      },
+      "resultsVisibleTo": "all",
+      "referralCode": null,
+      "picture": "review",
+      "clearId": "none",
+      "accountId": 900007,
+      "firstName": "Sam",
+      "lastName": "Okoye",
+      "email": "nomhq@example.test",
+      "birthDate": "1999-01-09"
+    },
+    {
+      "title": "",
+      "sex": "Female",
+      "stageNames": [],
+      "twitter": null,
+      "address": {
+        "lines": [
+          "48 Sample Avenue"
+        ],
+        "city": "Miami",
+        "state": "FL",
+        "postalCode": "33130",
+        "country": "United States"
+      },
+      "countryId": 3,
+      "phone": "(305) 555-0142",
+      "mhq": {
+        "status": "none",
+        "inDays": null
+      },
+      "governmentIdExpiresInDays": null,
+      "phiAuthorized": false,
+      "phiRevoked": false,
+      "reminderDays": 14,
+      "smsAlerts": true,
+      "photoOnResults": true,
+      "agent": {
+        "state": "unspecified"
+      },
+      "resultsVisibleTo": "all",
+      "referralCode": null,
+      "picture": "none",
+      "clearId": "none",
+      "activated": false,
+      "accountId": 900002,
+      "firstName": "Imani",
+      "lastName": "Okafor",
+      "email": "pending@example.test",
+      "birthDate": "2001-03-14"
+    }
+  ],
+  "clearance": [
+    {
+      "accountId": 900001,
+      "drawDaysAgo": 3,
+      "regions": [
+        "us"
+      ],
+      "tags": [
+        "GSP",
+        "CT/GC-SWABS",
+        "MGEN"
+      ]
+    },
+    {
+      "accountId": 900005,
+      "drawDaysAgo": 10,
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "tags": [
+        "GSP"
+      ]
+    },
+    {
+      "accountId": 900006,
+      "drawDaysAgo": 5,
+      "regions": [
+        "us"
+      ],
+      "tags": [
+        "GSP"
+      ],
+      "blocked": true
+    }
+  ],
+  "results": [
+    {
+      "accountId": 900001,
+      "site": "tts",
+      "orderId": 880012,
+      "drawDaysAgo": 0,
+      "panels": [
+        "GSP",
+        "CT/GC-SWABS"
+      ],
+      "state": "scanned",
+      "scannedAtTime": "09:42",
+      "trackingNumber": "794600000000"
+    },
+    {
+      "accountId": 900001,
+      "site": "tts",
+      "orderId": 880009,
+      "drawDaysAgo": 3,
+      "panels": [
+        "GSP",
+        "CT/GC-SWABS",
+        "MGEN"
+      ],
+      "state": "ready"
+    },
+    {
+      "accountId": 900001,
+      "site": "tts",
+      "orderId": 880004,
+      "drawDaysAgo": 17,
+      "panels": [
+        "GSP"
+      ],
+      "state": "ready"
+    },
+    {
+      "accountId": 900001,
+      "site": "tts",
+      "orderId": 880002,
+      "drawDaysAgo": 31,
+      "panels": [],
+      "state": "ready"
+    },
+    {
+      "accountId": 900001,
+      "site": "tts",
+      "orderId": 880001,
+      "drawDaysAgo": 45,
+      "panels": [
+        "GSP"
+      ],
+      "state": "refunded"
+    },
+    {
+      "accountId": 900001,
+      "site": "ikms",
+      "orderId": 881003,
+      "drawDaysAgo": 3,
+      "panels": [
+        "GSP",
+        "CT/GC-SWABS",
+        "MGEN"
+      ],
+      "state": "ready"
+    },
+    {
+      "accountId": 900001,
+      "site": "ikms",
+      "orderId": 881001,
+      "drawDaysAgo": 60,
+      "panels": [
+        "CT/GC-URINE"
+      ],
+      "state": "ready"
+    },
+    {
+      "accountId": 900005,
+      "site": "tts",
+      "orderId": 880020,
+      "drawDaysAgo": 1,
+      "panels": [
+        "GSP"
+      ],
+      "state": "in-testing"
+    },
+    {
+      "accountId": 900005,
+      "site": "tts",
+      "orderId": 880015,
+      "drawDaysAgo": 10,
+      "panels": [
+        "GSP"
+      ],
+      "state": "ready"
+    },
+    {
+      "accountId": 900005,
+      "site": "ikms",
+      "orderId": 881010,
+      "drawDaysAgo": 10,
+      "panels": [
+        "GSP"
+      ],
+      "state": "ready"
+    },
+    {
+      "accountId": 900006,
+      "site": "tts",
+      "orderId": 880030,
+      "drawDaysAgo": 5,
+      "panels": [
+        "GSP"
+      ],
+      "state": "ready"
+    },
+    {
+      "accountId": 900006,
+      "site": "tts",
+      "orderId": 880028,
+      "drawDaysAgo": 21,
+      "panels": [
+        "GSP",
+        "COVID"
+      ],
+      "state": "unsuitable"
+    },
+    {
+      "accountId": 900006,
+      "site": "tts",
+      "orderId": 880031,
+      "drawDaysAgo": null,
+      "panels": [
+        "GSP"
+      ],
+      "state": "pending"
+    },
+    {
+      "accountId": 900006,
+      "site": "ikms",
+      "orderId": 881020,
+      "drawDaysAgo": 2,
+      "panels": [
+        "GSP"
+      ],
+      "state": "collected"
+    }
+  ]
+}

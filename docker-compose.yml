@@ -1,0 +1,45 @@
+# Demo: the backend runs on sample data only (backend/src/demo-env.ts) and
+# needs no settings files. Browsers reach the API through each site's frontend.
+#
+#   docker compose up --build
+#   TTS:  http://localhost:3021    IKMS: http://localhost:3022
+name: demotts
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    ports:
+      - "127.0.0.1:3020:3020"
+    environment:
+      TTS_ORIGINS: http://localhost:3021
+      IKMS_ORIGINS: http://localhost:3022
+    restart: unless-stopped
+
+  # Both frontends are the same code, built once per brand.
+  tts-front:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        BRAND: tts
+    environment:
+      PORT: "3021"
+      API_INTERNAL_URL: http://backend:3020
+    ports:
+      - "3021:3021"
+    restart: unless-stopped
+
+  ikms-front:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        BRAND: ikms
+    environment:
+      PORT: "3022"
+      API_INTERNAL_URL: http://backend:3020
+    ports:
+      - "3022:3022"
+    restart: unless-stopped
